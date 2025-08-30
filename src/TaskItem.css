@@ -1,0 +1,23 @@
+.task-item {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.completed {
+  color: green;
+  font-weight: bold;
+}
+
+.not-completed {
+  color: red;
+}
+
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
